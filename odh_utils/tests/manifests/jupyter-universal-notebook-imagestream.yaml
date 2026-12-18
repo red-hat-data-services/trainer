@@ -25,4 +25,4 @@ spec:
       opendatahub.io/workbench-image-recommended: "true"
     from:
       kind: DockerImage
-      name: quay.io/opendatahub/odh-workbench-jupyter-universal-cpu-py312-c9s:odh-stable
+      name: quay.io/rhoai/odh-workbench-jupyter-universal-cpu-py312-rhel9:rhoai-3.7-ea.1
